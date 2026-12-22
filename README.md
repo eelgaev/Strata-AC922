@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **This repository is archived. The AC922 work continues in [Legion](https://github.com/eelgaev/Legion)**, which runs
+> Qwen3.8-Flash-Next, Gemma 4, NemoChonk and more on the IBM AC922 (V100, NVLink 2.0, POWER9) and on the DGX Spark.
+> Please use Legion: <https://github.com/eelgaev/Legion>
+
 > [!NOTE]
 > **This is the `ac922` fork of [Niko1221/Strata](https://github.com/Niko1221/Strata)** for the **IBM Power System
 > AC922** (2x POWER9, 4x V100-SXM2 16 GB, NVLink 2.0, ppc64le, unified memory). It is experimental and not supported
